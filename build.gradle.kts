@@ -13,14 +13,14 @@ java {
 
 dependencies {
     implementation(platform("org.springframework.ai:spring-ai-bom:2.1.0"))
-    implementation(platform("org.springaicommunity:spring-ai-agentcore-bom:2.4.0"))
+    implementation(platform("org.springaicommunity:spring-ai-agentcore-bom:2.4.1"))
     implementation("org.springframework.ai:spring-ai-starter-model-bedrock-converse")
     implementation("org.springaicommunity:spring-ai-agentcore-runtime-starter")
 }
 
 // Agent Skills, extracted with ./gradlew extractSkillsJars
 dependencies {
-    skill("com.jamesward:skills:0.0.30")
+    skill("com.jamesward:skills:0.0.32")
 }
 
 skillsjars {
