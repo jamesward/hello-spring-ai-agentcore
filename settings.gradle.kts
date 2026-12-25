@@ -1,8 +1,17 @@
 rootProject.name = "hello-spring-ai-bedrock"
 
-dependencyResolutionManagement {
-    @Suppress("UnstableApiUsage")
+pluginManagement {
     repositories {
+        maven("https://maven-central.storage-download.googleapis.com/maven2/") { name = "GoogleMavenCentral" }
+        mavenCentral()
+        gradlePluginPortal()
+    }
+}
+
+dependencyResolutionManagement {
+    repositoriesMode = RepositoriesMode.FAIL_ON_PROJECT_REPOS
+    repositories {
+        maven("https://maven-central.storage-download.googleapis.com/maven2/") { name = "GoogleMavenCentral" }
         mavenCentral()
     }
 }
