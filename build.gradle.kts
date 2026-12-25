@@ -1,5 +1,4 @@
 plugins {
-    id("com.skillsjars.gradle-plugin") version "0.2.0"
     java
     id("org.springframework.boot") version "4.2.1"
     id("io.spring.dependency-management") version "1.1.7"
@@ -18,11 +17,6 @@ dependencies {
     implementation("org.springaicommunity:spring-ai-agentcore-runtime-starter")
 }
 
-// Agent Skills, extracted with ./gradlew extractSkillsJars
-dependencies {
-    skill("com.jamesward:skills:0.0.33")
-}
-
-skillsjars {
-    outputDir.set(layout.projectDirectory.dir(".kiro/skills"))
+tasks.withType<JavaCompile> {
+    options.compilerArgs.addAll(listOf("-Xlint:all", "-Werror"))
 }
